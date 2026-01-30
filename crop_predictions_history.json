@@ -1,0 +1,28 @@
+[
+  {
+    "Soil_pH": 6.5,
+    "Temperature": 15.2,
+    "Humidity": 80.0,
+    "Wind_Speed": 6.7,
+    "N": 63.0,
+    "P": 60.0,
+    "K": 55.0,
+    "Soil_Quality": 59.3,
+    "Crop_Type": "Rice",
+    "yield": 3.0,
+    "date": "2025-10-31 05:45:27"
+  },
+  {
+    "Soil_pH": 6.5,
+    "Temperature": 15.2,
+    "Humidity": 80.0,
+    "Wind_Speed": 6.7,
+    "N": 63.0,
+    "P": 60.0,
+    "K": 55.0,
+    "Soil_Quality": 59.3,
+    "Crop_Type": "Soybean",
+    "yield": 44.89,
+    "date": "2025-10-31 05:44:40"
+  }
+]
